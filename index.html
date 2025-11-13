@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<ht lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payedone - Sistema Financeiro</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="welcome-section">
+            <div class="logo"></div>
+            
+            <!-- Formulário de Login -->
+            <div id="loginForm" class="form-container active">
+                <h1>Bem-vindo !</h1>
+                <p class="subtitle">Segurança em cada escolha</p>
+                
+                <form id="login">
+                    <div class="input-group">
+                        <label for="loginEmail">Email do Usuário</label>
+                        <input type="email" id="loginEmail" placeholder="Digite seu nome de usuário" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="loginPassword">Senha</label>
+                        <input type="password" id="loginPassword" placeholder="Digite sua senha" required>
+                    </div>
+  
+                    <button type="submit" href="/pages/home.html" >Entrar</button>
+                </form>
+                
+                <div class="switch-form">
+                    Não tem uma conta? <a id="showRegister">Cadastre-se</a>
+                </div>
+            </div>
+            
+            <!-- Formulário de Cadastro -->
+            <div id="registerForm" class="form-container">
+                <h1>Criar Conta</h1>
+                <p class="subtitle">Junte-se a nós e seja parte da inovação na saúde</p>
+                
+                <form id="register">
+                    <div class="input-group">
+                        <label for="registerName">Nome Completo</label>
+                        <input type="text" id="registerName" placeholder="Digite seu nome completo" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="registerEmail">E-mail</label>
+                        <input type="email" id="registerEmail" placeholder="Digite seu e-mail" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="registerPassword">Senha</label>
+                        <input type="password" id="registerPassword" placeholder="Crie uma senha" required>
+                    </div>
+                    
+                    <button type="submit">Cadastrar</button>
+                </form>
+                
+                <div class="switch-form">
+                    Já tem uma conta? <a id="showLogin">Faça login</a>
+                </div>
+            </div>
+            
+            <!-- Área de mensagens -->
+            <div id="message"></div>
+        </div>
+        
+        <div class="brand-section">
+            <h2 class="brand-title"></h2>
+            <h3 class="brand-subtitle"></h3>
+            <p class="brand-description"></p>
+            <img src="img/image-removebg-preview (18).png"
+        </div>
+    </div>
+
+    <script src="js/login.js"></script>
+</body>
+</html>
